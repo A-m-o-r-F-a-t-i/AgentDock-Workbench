@@ -18,6 +18,8 @@ AgentDock Workbench 将 ChatGPT、Claude、Codex 等 MCP 客户端连接到本�
 
 </div>
 
+> **[ACTOVO v0.0.1 预发布](https://github.com/A-m-o-r-F-a-t-i/actovo/releases/tag/v0.0.1)**已在 [ACTOVO 独立仓库](https://github.com/A-m-o-r-F-a-t-i/actovo)发布。ACTOVO 可以与 AgentDock Workbench 并行安装。Windows、macOS 和 Linux 支持按类别导入旧数据，Android 从空白启动。[迁移说明](https://github.com/A-m-o-r-F-a-t-i/actovo/blob/main/README.zh-CN.md#%E5%AF%BC%E5%85%A5%E9%80%89%E5%AE%9A%E6%95%B0%E6%8D%AE) · [AgentDock Workbench 1.x 发行历史](https://github.com/A-m-o-r-F-a-t-i/AgentDock-Workbench/releases)
+
 <p align="center">
   <img
     src="./docs/assets/agentdock-multi-device.png"

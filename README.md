@@ -18,6 +18,8 @@ AgentDock Workbench connects ChatGPT, Claude, Codex, and other MCP clients to lo
 
 </div>
 
+> **[ACTOVO v0.0.1 prerelease](https://github.com/A-m-o-r-F-a-t-i/actovo/releases/tag/v0.0.1)** is available from the [independent ACTOVO repository](https://github.com/A-m-o-r-F-a-t-i/actovo). ACTOVO installs alongside AgentDock Workbench. Windows, macOS, and Linux can import selected data. Android starts with a fresh setup. [Migration instructions](https://github.com/A-m-o-r-F-a-t-i/actovo/blob/main/README.md#import-selected-data) · [AgentDock Workbench 1.x releases](https://github.com/A-m-o-r-F-a-t-i/AgentDock-Workbench/releases)
+
 <p align="center">
   <img
     src="./docs/assets/agentdock-multi-device.png"
